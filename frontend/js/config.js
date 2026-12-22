@@ -6,8 +6,8 @@ export const RES_W = 480;
 export const RES_H = 270;
 
 // Numéro de version affiché dans le panneau, aux crédits et sur la carte de
-// partage. "dev" ici : la CI le remplace par 3.<nombre de commits git> en
-// construisant l'image (voir frontend/Dockerfile).
+// partage. "dev" ici : tools/build_itch.py le remplace par
+// 3.<nombre de commits git> dans l'archive.
 export const VERSION = "dev";
 
 export const PALETTE = {

@@ -29,7 +29,8 @@ export default [
     },
     rules: {
       // "warn" plutôt que "error" : un argument/import non utilisé pendant
-      // une itération ne doit pas bloquer la CI, juste être visible.
+      // une itération est visible sans être une erreur ; `npm run lint`
+      // n'en tolère aucun (--max-warnings 0).
       "no-unused-vars": ["warn", { argsIgnorePattern: "^_" }],
     },
   },

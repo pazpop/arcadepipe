@@ -16,21 +16,10 @@ Le kit presse (`frontend/press/`) et les textes des pages itch.io et YouTube
 ([`descriptions-itch-youtube.html`](descriptions-itch-youtube.html)) restent dans le dépôt : ils ne sont pas dans
 l'archive.
 
-## CI/CD
+## Dépendances
 
-```mermaid
-flowchart TD
-    PR["Pull request"] --> checks
-    push["Push sur main"] --> checks
-    checks["Lint (eslint), code fantôme (check_unused.py),<br/>tests (node --test, Playwright)"]
-```
+Pas de CI : les tests se lancent à la main (voir `.claude/CLAUDE.md`, « Tests à lancer »), ainsi que `npm audit`
+dans `frontend/` et `e2e/` de temps en temps.
 
-Tout est dans `.github/workflows/tests.yml`, hormis l'audit hebdomadaire. La CI ne construit ni ne publie rien :
-l'archive d'itch.io se fait à la main.
-
-- Actions GitHub épinglées par SHA de commit : un tag peut être redéplacé, un SHA non.
-- `.github/workflows/audit.yml` lance `npm audit` chaque lundi : une faille publiée entre deux pushs dans une
-  dépendance fait échouer ce workflow, et GitHub prévient par courriel. GitHub le suspend après 60 jours sans activité
-  dans le dépôt.
 - `overrides` de `frontend/package.json` force `minimatch` en version 11 (GHSA-g3hv-75wg-m249), qu'ESLint ne demande pas
   encore : à retirer dès qu'il la demande.

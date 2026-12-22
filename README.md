@@ -18,7 +18,7 @@ cd frontend && python -m http.server 5500   # http://localhost:5500
 
 ## Stack
 
-JS vanilla (modules ES6) + Canvas 2D, sans build · classement dans le stockage du navigateur · musique MP3 (Web Audio) · CI GitHub Actions.
+JS vanilla (modules ES6) + Canvas 2D, sans build · classement dans le stockage du navigateur · musique MP3 (Web Audio).
 
 ## Publication
 

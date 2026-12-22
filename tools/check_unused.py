@@ -6,7 +6,7 @@
 - un sélecteur de style.css qui ne correspond plus à rien.
 
 Usage, depuis la racine du dépôt :  python tools/check_unused.py
-Sort en erreur s'il trouve quelque chose (lancé par la CI, job lint).
+Sort en erreur s'il trouve quelque chose.
 """
 import pathlib
 import re
